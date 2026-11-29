@@ -4,7 +4,6 @@ Play SimCity (1989) DOS 1.10 or 1.12 in high-resolution Olivetti monochrome or 1
 
 Both the monochrome and 16-colour renderers were tested on a physical Olivetti M28 with an 8 MHz 286. On the M28, the performance is noticable better compared to the 640x200 CGA and 640x350 EGA renders running on the same machine.
 
-Limitations! This patch has not yet been tested on Olivetti compatible hardware, nor on a real M24.
 
 ### Olivetti DEB/EGC · 16 colours
 
