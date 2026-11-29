@@ -1,0 +1,5 @@
+Build from a checkout or the extracted source archive with Python 3.10+ and Yasm 1.3.
+
+python -B pack.py --assembler C:\tools\yasm.exe --out C:\tmp\simcity-build
+
+SCMVP13.ZIP contains the DOS installer. SCMV13S.ZIP contains the corresponding source.
