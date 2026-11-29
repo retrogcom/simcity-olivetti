@@ -2,7 +2,7 @@
 
 Play SimCity (1989) DOS 1.10 or 1.12 in high-resolution Olivetti monochrome or 16-colour graphics. The city window gains three 16-pixel tile rows over the original 640×350 EGA layout. 
 
-Both the monochrome and 16-colour renderers were tested on a physical Olivetti M28 with an 8 MHz 286. On the M28, the performance is noticable better compared to the 640x200 CGA and 640x350 EGA renders running on the same machine.
+Both the monochrome and 16-colour renderers has been tested on a Olivetti M28 with an 8 MHz 286 and EGC card. On the M28, the performance is noticeable better compared to the 640x200 CGA and 640x350 EGA renders running on the same machine.
 
 
 ### Olivetti DEB/EGC · 16 colours
@@ -25,7 +25,7 @@ DOS 3.1 or later and a complete installation of SimCity 1.10 or 1.12.
 
 ## Install and play
 
-1. Start with a clean copy of the installed game. Extract `INSTALL.EXE` into the game directory.
+1. Extract `INSTALL.EXE` into the game directory.
 2. Only applicable for colour; supply a supported `EGA.CPI`. Setup searches the DOS `PATH` first, then checks the current game directory and finally looks beside `INSTALL.EXE`. If it still needs the file, enter either its directory (for example `C:\DOS`) or its full filename when prompted.
 3. From the game directory, run `INSTALL.EXE`. The optional `/C` check reads the inputs without writing any files.
 
@@ -39,16 +39,16 @@ Installing both modes adds six files beside the game: `SIMCITY.COM`, `SETTINGS.C
 
 Both patched renderers need more conventional memory than the original game due to performance optimizations. The colour renderer also keeps a tile cache in conventional RAM as the cache cannot fit in video RAM as it does in the EGA version.  The table gives the **extra memory reserved at startup** for the renderer.
 
-| English game | Monochrome | 16-colour, M24 (8086/8088) | 16-colour, M28 (286+) |
+| Version | Monochrome | 16-colour, M24 (8086/8088) | 16-colour, M28 (286+) |
 | --- | ---: | ---: | ---: |
 | 1.10 | 10,352 bytes | 40,288 bytes | 38,464 bytes |
 | 1.12 | 11,216 bytes | 40,560 bytes | 38,736 bytes |
 
 The 1.12 Detroit scenario used about 571 KiB. The free space needed depends on the renderer and what you load. If a scenario reports `FATAL error: could not allocate buffer` then you need more free conventional memory.
 
-## Mnochrome title and scenario artwork
+## Monochrome title and scenario artwork
 
-Some game disks omit the dedicated monochrome title and scenario-selection pictures. The patch checks each file separately when the screen opens.
+Some game releases omit the dedicated monochrome title and scenario-selection pictures. The patch checks each file separately when the screen opens.
 
 | Screen | Dedicated monochrome | Fallback |
 | --- | --- | --- |
