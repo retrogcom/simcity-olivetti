@@ -1,6 +1,6 @@
 # Olivetti 640x400 monochrome and 16 color DEB/EGC patch for Simcity (1989)
 
-Play SimCity (1989) DOS 1.10 or 1.12 in high-resolution Olivetti monochrome or 16-colour graphics. The city window gains three 16-pixel tile rows over the original 640×350 EGA layout. 
+Play SimCity (1989) DOS 1.10 or 1.12 (also known as E1.10/E1.12) in high-resolution Olivetti monochrome or 16-colour graphics. The city window gains three 16-pixel tile rows over the original 640×350 EGA layout. 
 
 Both the monochrome and 16-colour renderers has been tested on a Olivetti M28 with an 8 MHz 286 and EGC card. On the M28, the performance is noticeable better compared to the 640x200 CGA and 640x350 EGA renders running on the same machine.
 
@@ -31,7 +31,7 @@ DOS 3.1 or later and a complete installation of SimCity 1.10 or 1.12.
 
 After a successful installation, type `SIMCITY` to play. Setup selects Olivetti monochrome when both renderers are installed, or the installed renderer for a single-mode setup. You can change the selection later in `SETTINGS`. The original video choices remain available in `SETTINGS`.
 
-Setup selects the 8086/8088 or 286-and-later colour build for the machine running it. Use `INSTALL /MONO` for monochrome alone, or `INSTALL /COLOUR` for colour alone.
+Use `INSTALL /MONO` for monochrome alone, or `INSTALL /COLOUR` for colour alone.
 
 Installing both modes adds six files beside the game: `SIMCITY.COM`, `SETTINGS.COM`, `SCEGC.EXE`, `SCEGC.CFG`, `SCMONO.EXE` and `SCMONO.CFG`. A single-mode install adds the two front ends and the selected renderer's `.EXE` and `.CFG`. 
 
