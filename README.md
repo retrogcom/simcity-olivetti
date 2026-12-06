@@ -1,6 +1,6 @@
 # Olivetti 640x400 monochrome and 16 color DEB/EGC patch for Simcity (1989)
 
-Play SimCity (1989) DOS 1.10 or 1.12 (also known as E1.10/E1.12) in high-resolution Olivetti monochrome or 16-colour graphics. The city window gains three 16-pixel tile rows over the original 640×350 EGA layout. 
+Play SimCity (1989) DOS E1.10 or E1.12 in high-resolution Olivetti monochrome or 16-colour graphics. The city window gains three 16-pixel tile rows over the original 640×350 EGA layout. 
 
 Both the monochrome and 16-colour renderers has been tested on a Olivetti M28 with an 8 MHz 286 and EGC card. On the M28, the performance is noticeable better compared to the 640x200 CGA and 640x350 EGA renders running on the same machine.
 
@@ -21,7 +21,7 @@ Both the monochrome and 16-colour renderers has been tested on a Olivetti M28 wi
 | Monochrome | An Olivetti M24, M28 or compatible machine with BIOS video mode 40h. Use the game’s MONO and CEGA assets. |
 | 16-colour | An Olivetti DEB/EGC board, its resident `DEBDRIVE` driver, the game’s CEGA graphics, and a supported `EGA.CPI` from your DOS installation (installer will check PATH). |
 
-DOS 3.1 or later and a complete installation of SimCity 1.10 or 1.12. 
+DOS 3.1 or later and a complete installation of SimCity E1.10 or E1.12. 
 
 ## Install and play
 
@@ -44,7 +44,7 @@ Both patched renderers need more conventional memory than the original game due 
 | 1.10 | 10,352 bytes | 40,288 bytes | 38,464 bytes |
 | 1.12 | 11,216 bytes | 40,560 bytes | 38,736 bytes |
 
-The 1.12 Detroit scenario used about 571 KiB. The free space needed depends on the renderer and what you load. If a scenario reports `FATAL error: could not allocate buffer` then you need more free conventional memory.
+The E1.12 Detroit scenario used about 571 KiB. The free space needed depends on the renderer and what you load. If a scenario reports `FATAL error: could not allocate buffer` then you need more free conventional memory.
 
 ## Monochrome title and scenario artwork
 
